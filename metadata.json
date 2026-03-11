@@ -1,0 +1,5 @@
+{
+  "name": "Exam Scheduler",
+  "description": "An automatic exam timetable generator with constraint satisfaction scheduling for schools and colleges.",
+  "requestFramePermissions": []
+}
